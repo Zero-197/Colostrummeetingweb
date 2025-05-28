@@ -7,21 +7,21 @@ import { Navigation } from "@/components/navigation"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-    title: "International Scientific Meeting on colostrum",
-    description: "International Scientific Meeting on colostrum - Abstracts and Conference Information",
+  title: "International Scientific Meeting on colostrum",
+  description: "International Scientific Meeting on colostrum - Abstracts and Conference Information",
 }
 
 export default function RootLayout({
-                                       children,
-                                   }: {
-    children: React.ReactNode
+  children,
+}: {
+  children: React.ReactNode
 }) {
-    return (
-        <html lang="en">
-        <body className={inter.className}>
+  return (
+    <html lang="en">
+      <body className={inter.className}>
         <Navigation />
         <main>{children}</main>
-        </body>
-        </html>
-    )
+      </body>
+    </html>
+  )
 }

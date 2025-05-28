@@ -1,0 +1,92 @@
+"use client"
+
+import { useState } from "react"
+import Link from "next/link"
+import { usePathname } from "next/navigation"
+import { Button } from "@/components/ui/button"
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import { Menu } from "lucide-react"
+import { cn } from "@/lib/utils"
+import logo from "../../public/ColostrumLogo.png"
+import Image from "next/image";
+
+const navigation = [
+  { name: "Welcome", href: "/" },
+  { name: "Info", href: "/info" },
+  { name: "Venue", href: "/venue" },
+  { name: "Committees", href: "/committees" },
+  { name: "Program", href: "/program" },
+  { name: "Registration", href: "/registration" },
+  { name: "Speakers", href: "/speakers" },
+  { name: "Accommodation", href: "/accommodation" },
+]
+
+export function Navigation() {
+  const [isOpen, setIsOpen] = useState(false)
+  const pathname = usePathname()
+
+  return (
+    <header className="w-full bg-white border-b border-gray-200">
+      <div className="container mx-auto px-4 py-4 max-w-6xl">
+        <div className="flex items-start gap-6">
+          {/* Logo */}
+          <div className="flex-0">
+            <div className="w-75 h-50 border-gray-300 flex items-center justify-center">
+              <Image src={logo.src} alt={logo.src} width={750} height={500}></Image>
+            </div>
+          </div>
+
+          {/* Content */}
+          <div className="flex-1 min-w-0">
+            <h1 className="text-2xl font-semibold text-gray-800 mb-5 mt-8">II International Scientific Meeting on colostrum</h1>
+
+            {/* Desktop Navigation */}
+            <nav className="hidden lg:flex flex-wrap gap-x-6 gap-y-2">
+              {navigation.map((item) => (
+                <Link
+                  key={item.name}
+                  href={item.href}
+                  className={cn(
+                    "text-blue-600 hover:text-blue-800 transition-colors text-xl font-medium",
+                    pathname === item.href && "text-blue-800 font-semibold mb-2",
+                  )}
+                >
+                  {item.name}
+                </Link>
+              ))}
+            </nav>
+
+            {/* Mobile Navigation */}
+            <div className="lg:hidden">
+              <Sheet open={isOpen} onOpenChange={setIsOpen}>
+                <SheetTrigger asChild>
+                  <Button variant="outline" size="sm">
+                    <Menu className="h-4 w-4" />
+                    <span className="ml-2">Menu</span>
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="right" className="w-[300px]">
+                  <div className="flex flex-col space-y-4 mt-4">
+                    {navigation.map((item) => (
+                      <Link
+                        key={item.name}
+                        href={item.href}
+                        onClick={() => setIsOpen(false)}
+                        className={cn(
+                          "text-blue-600 hover:text-blue-800 transition-colors font-medium",
+                          pathname === item.href && "text-blue-800 font-semibold",
+                        )}
+                      >
+                        {item.name}
+                      </Link>
+                    ))}
+                  </div>
+                </SheetContent>
+              </Sheet>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  )
+}
