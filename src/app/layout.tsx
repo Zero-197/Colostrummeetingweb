@@ -7,8 +7,8 @@ import { Navigation } from "@/components/navigation"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "International Scientific Meeting on colostrum",
-  description: "International Scientific Meeting on colostrum - Abstracts and Conference Information",
+  title: "II International Scientific Meeting on colostrum",
+  description: "II International Scientific Meeting on colostrum - Information",
 }
 
 export default function RootLayout({

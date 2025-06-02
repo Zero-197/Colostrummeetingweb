@@ -4,10 +4,10 @@ import { useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import {Sheet, SheetContent, SheetTitle, SheetTrigger} from "@/components/ui/sheet"
 import { Menu } from "lucide-react"
 import { cn } from "@/lib/utils"
-import logo from "../../public/ColostrumLogo.png"
+import logo from "@/public/ColostrumLogo.png"
 import Image from "next/image";
 
 const navigation = [
@@ -59,9 +59,10 @@ export function Navigation() {
             {/* Mobile Navigation */}
             <div className="lg:hidden">
               <Sheet open={isOpen} onOpenChange={setIsOpen}>
+                <SheetTitle className={"text-blue-400 top-2"}></SheetTitle>
                 <SheetTrigger asChild>
-                  <Button variant="outline" size="sm">
-                    <Menu className="h-4 w-4" />
+                  <Button variant="outline" size="default">
+                    <Menu className="h-5 w-5" />
                     <span className="ml-2">Menu</span>
                   </Button>
                 </SheetTrigger>
@@ -73,8 +74,8 @@ export function Navigation() {
                         href={item.href}
                         onClick={() => setIsOpen(false)}
                         className={cn(
-                          "text-blue-600 hover:text-blue-800 transition-colors font-medium",
-                          pathname === item.href && "text-blue-800 font-semibold",
+                          "text-blue-600 hover:text-blue-800 transition-discrete hover:ml-6 transition-colors font-medium ml-4",
+                          pathname === item.href && "text-blue-800 font-semibold ml-4",
                         )}
                       >
                         {item.name}
