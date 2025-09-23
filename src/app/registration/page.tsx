@@ -1,27 +1,17 @@
-import { Construction } from "lucide-react"
-import { Card, CardContent } from "@/components/ui/card"
-import Link from "next/link"
+'use client';
 import { Button } from "@/components/ui/button"
 
 export default function RegistrationPage() {
+    // Redirect to the external registration page
+    function Onpress() {
+        location.replace("https://uguelph.sabreconnect.com/registration/Register/default.aspx?code=ISMC2026");
+    }
+
   return (
-    <div className="min-h-screen bg-white flex items-center justify-center p-4">
-      <Card className="w-full max-w-md text-center shadow-lg border">
-        <CardContent className="p-8 space-y-6">
-          <div className="w-20 h-20 mx-auto bg-red-600 rounded-full flex items-center justify-center">
-            <Construction className="w-10 h-10 text-white" />
-          </div>
-          <div className="space-y-2">
-            <h1 className="text-2xl font-bold text-gray-800">Under Construction</h1>
-            <p className="text-gray-600">
-              Registration system is being set up. Registration details and forms will be available soon.
-            </p>
-          </div>
-          <Link href="/">
-            <Button className="w-full bg-blue-600 hover:bg-blue-700">Back to Welcome</Button>
-          </Link>
-        </CardContent>
-      </Card>
+    <div className="min-h-screen bg-white flex justify-center p-4">
+              <Button onClick={Onpress} className="w-full max-w h-full bg-blue-600 hover:bg-blue-700 text-white font-semibold text-lg rounded shadow-lg transition-colors duration-200">
+                  Click here to register for the II Colostrum Conference
+              </Button>
     </div>
   )
 }
