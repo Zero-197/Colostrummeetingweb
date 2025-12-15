@@ -8,8 +8,8 @@ import { Footer } from "@/components/footer"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "II International Scientific Meeting on colostrum",
-  description: "II International Scientific Meeting on colostrum - Information",
+  title: "II International Scientific Meeting on Colostrum",
+  description: "II International Scientific Meeting on Colostrum - Information",
 }
 
 export default function RootLayout({

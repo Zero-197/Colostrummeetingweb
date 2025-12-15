@@ -13,11 +13,14 @@ const navigation = [
   { name: "Welcome", href: "/" },
   { name: "Info", href: "/info" },
   { name: "Venue", href: "/venue" },
-  { name: "Committees", href: "/committees" },
+  { name: "Organizing Committee", href: "/organizingcommittee" },
   { name: "Program", href: "/program" },
   { name: "Registration", href: "/registration" },
   { name: "Speakers", href: "/speakers" },
   { name: "Accommodation", href: "/accommodation" },
+  { name: "Producer Day", href: "/producerday" },
+  { name: "Sponsors", href: "/sponsors" },
+  { name: "Attractions", href: "/attractions" },
 ]
 
 export function Navigation() {
@@ -29,7 +32,7 @@ export function Navigation() {
       <div className="container mx-auto px-4 py-4 max-w-6xl">
         <div className="flex items-start gap-3">
           {/* Logo */}
-          <div className="relative flex-1 basis-1/2 min-w-0 aspect-[3/2]">
+          <div className="relative flex-1 basis-1/3 min-w-0 aspect-[3/2]">
             <Image
                 src="/ColostrumLogo.png"
                 alt="Colostrum logo"
@@ -44,7 +47,7 @@ export function Navigation() {
           {/* Content */}
           <div className="flex-1 basis-1/2 min-w-0 w-full">
             <h1 className="text-2xl font-semibold text-gray-800 mb-5 mt-8">II International Scientific Meeting on
-              colostrum</h1>
+              Colostrum</h1>
 
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex flex-wrap gap-x-6 gap-y-2">
@@ -54,7 +57,7 @@ export function Navigation() {
                       href={item.href}
                       className={cn(
                           "text-blue-600 hover:text-blue-800 transition-colors text-xl font-medium",
-                          pathname === item.href && "text-blue-800 font-semibold mb-2",
+                          pathname === item.href && "text-blue-800 font-semibold",
                       )}
                   >
                     {item.name}
