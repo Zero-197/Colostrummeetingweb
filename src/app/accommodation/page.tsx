@@ -17,39 +17,6 @@ export default function AccommodationPage() {
                     </CardContent>
                 </Card>
 
-                {/* ON CAMPUS */}
-                <section>
-                    <h2 className="text-3xl font-bold text-blue-700 mb-8">
-                        On Campus Accommodations (ideal for students)
-                    </h2>
-
-                    <Card className="bg-white shadow rounded-xl overflow-hidden">
-                        <Image
-                            src="/accommodation/image17.png"
-                            alt="On Campus Accommodations"
-                            width={1400}
-                            height={900}
-                            className="w-full object-cover aspect-[16/9]"
-                        />
-
-                        <CardContent className="p-6 space-y-4">
-                            <p className="text-gray-700 leading-relaxed">
-                                Enjoy the convenience of staying on The University of Guelph campus. We offer a variety of
-                                single or shared room styles in our traditional residences or townhouses. Our new &#34;Hotel-Style&#34;
-                                offering, Gordon Hall, is located just a short 5-minute walk from the heart of campus, and is
-                                directly across the street from a shopping centre.
-                            </p>
-                            <p className="text-gray-700 leading-relaxed">
-                                Our residences include WiFi in every room, complimentary laundry facilities and complimentary parking.
-                            </p>
-
-                            <p className="font-semibold text-gray-800">
-                                Booking link will be provided in January 2026.
-                            </p>
-                        </CardContent>
-                    </Card>
-                </section>
-
                 {/* DELTA HOTEL */}
                 <section>
                     <h2 className="text-3xl font-bold text-blue-700 mb-8">Delta Hotel by Marriott</h2>
@@ -77,6 +44,47 @@ export default function AccommodationPage() {
                                 className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
                             >
                                 Book Delta Hotel
+                            </a>
+                        </CardContent>
+                    </Card>
+                </section>
+
+                {/* ON CAMPUS */}
+                <section>
+                    <h2 className="text-3xl font-bold text-blue-700 mb-8">
+                        On Campus Accommodations (ideal for students)
+                    </h2>
+
+                    <Card className="bg-white shadow rounded-xl overflow-hidden">
+                        <Image
+                            src="/accommodation/image17.png"
+                            alt="On Campus Accommodations"
+                            width={1400}
+                            height={900}
+                            className="w-full object-cover aspect-[16/9]"
+                        />
+
+                        <CardContent className="p-6 space-y-4">
+                            <p className="text-gray-700 leading-relaxed">
+                                Enjoy the convenience of staying on The University of Guelph campus. We offer a variety of
+                                single or shared room styles in our traditional residences or townhouses. Our new
+                                <span className="font-semibold"> “Hotel-Style” </span>
+                                offering, Gordon Hall, is located just a short 5-minute walk from the heart of campus, and is
+                                directly across the street from a shopping centre.
+                            </p>
+
+                            <p className="text-gray-700 leading-relaxed">
+                                Our residences include WiFi in every room, complimentary laundry facilities and complimentary parking.
+                            </p>
+
+                            {/* ✅ Booking link */}
+                            <a
+                                href="https://uoguelph.starrezhousing.com/StarRezConferenceX/E7000C24/108/1598/Book_Now-Group_Selection?GroupCode=COLOSTRUM26&HadEmptyContext=True"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-block mt-4 bg-orange-600 hover:bg-orange-700 text-white font-semibold px-6 py-3 rounded-lg transition-colors"
+                            >
+                                Book On-Campus Accommodation
                             </a>
                         </CardContent>
                     </Card>

@@ -8,7 +8,7 @@ const producerSpeakers = [
         name: "Dr. Dave Renaud",
         role: "Keynote Speaker",
         affiliation: "Department of Population Medicine, University of Guelph",
-        image: "/dave.jpg", // reemplazar con ruta real
+        image: "/dave.jpg", // replace with real path
         bio: "Dr. Dave Renaud is an Associate Professor at the University of Guelph. He received his DVM from the Ontario Veterinary College and a PhD in epidemiology from the Department of Population Medicine at the University of Guelph. His research focuses on identifying factors associated with improving cattle health, specifically in calves, and evaluating alternative management strategies to reduce antimicrobial use. He is also a practicing veterinarian working with dairy producers and calf raisers around the Guelph area.",
         highlights: [
             "Associate Professor at University of Guelph",
@@ -22,7 +22,7 @@ const producerSpeakers = [
         name: "Dr. Sabine Mann",
         role: "Keynote Speaker",
         affiliation: "Department of Population Medicine and Diagnostic Sciences, Cornell University",
-        image: "/sabine.png", // reemplazar con ruta real
+        image: "/sabine.png", // replace with real path
         bio: "Dr. Sabine Mann is an Associate Professor of Ambulatory and Production Medicine at Cornell University. She received her DVM degree from Hannover, Germany, her veterinary doctorate from LMU Munich, Germany, and her PhD from Cornell University in transition cow nutrition, physiology, and epidemiology. Her research focuses on metabolism, nutrition, and immunology, with interest in nutritional strategies that improve resilience in newborn calves and postpartum cows.",
         highlights: [
             "Associate Professor at Cornell University",
@@ -36,7 +36,7 @@ const producerSpeakers = [
         name: "Dr. Michael Steele",
         role: "Keynote Speaker",
         affiliation: "Department of Animal Biosciences, University of Guelph",
-        image: "/michael.jpg", // reemplazar con ruta real
+        image: "/michael.jpg", // replace with real path
         bio: "Dr. Michael Steele is a Professor at the University of Guelph, where his research focuses on how colostrum, milk programs, and early feeding strategies influence calf health, metabolism, and long-term performance. He collaborates with producers and industry partners to transform science into practical on-farm solutions. He has authored over 100 high-impact publications and is widely recognized for advancing calf welfare and dairy sustainability.",
         highlights: [
             "Professor at University of Guelph",
@@ -53,17 +53,22 @@ export default function ProducerDayPage() {
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
                 <div className="bg-white shadow-md rounded-xl p-8">
                     <h1 className="text-4xl font-bold text-gray-900 mb-4">Producer Day 2026</h1>
+
                     <div className="flex items-center gap-3 text-gray-700 mb-4">
                         <Calendar className="w-5 h-5" />
                         <p className="font-medium">Saturday, May 23rd, 2026 — 10:00 AM to 2:30 PM</p>
                     </div>
+
+                    {/* UPDATED LOCATION */}
                     <div className="flex items-center gap-3 text-gray-700 mb-4">
                         <MapPin className="w-5 h-5" />
-                        <p className="font-medium">Peter Clark Hall, University of Guelph</p>
+                        <p className="font-medium">Rozanski Hall, University of Guelph</p>
                     </div>
+
                     <p className="text-gray-600 leading-relaxed mb-4">
                         Followed by an optional tour of the state-of-the-art Ontario Dairy Research Center in Elora, ON.
                     </p>
+
                     <a
                         href="https://uguelph.sabreconnect.com/registration/Register/default.aspx?code=ISMC2026"
                         className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
@@ -74,21 +79,10 @@ export default function ProducerDayPage() {
 
                 <div className="grid gap-10 md:gap-12">
                     {producerSpeakers.map((speaker, index) => (
-                        <Card
-                            key={speaker.id}
-                            className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300"
-                        >
+                        <Card key={speaker.id} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
                             <CardContent className="p-0">
-                                <div
-                                    className={`grid lg:grid-cols-5 gap-0 ${
-                                        index % 2 === 1 ? "lg:grid-flow-col-dense" : ""
-                                    }`}
-                                >
-                                    <div
-                                        className={`lg:col-span-2 ${
-                                            index % 2 === 1 ? "lg:col-start-4" : ""
-                                        }`}
-                                    >
+                                <div className={`grid lg:grid-cols-5 gap-0 ${index % 2 === 1 ? "lg:grid-flow-col-dense" : ""}`}>
+                                    <div className={`lg:col-span-2 ${index % 2 === 1 ? "lg:col-start-4" : ""}`}>
                                         <div className="relative w-full aspect-[3/4] md:aspect-[4/5] bg-gray-100">
                                             <Image
                                                 src={speaker.image || "/placeholder.svg"}
@@ -99,11 +93,7 @@ export default function ProducerDayPage() {
                                         </div>
                                     </div>
 
-                                    <div
-                                        className={`lg:col-span-3 p-8 lg:p-12 ${
-                                            index % 2 === 1 ? "lg:col-start-1" : ""
-                                        }`}
-                                    >
+                                    <div className={`lg:col-span-3 p-8 lg:p-12 ${index % 2 === 1 ? "lg:col-start-1" : ""}`}>
                                         <h2 className="text-3xl font-bold text-gray-900 mb-2">{speaker.name}</h2>
                                         <p className="text-xl text-blue-600 font-semibold mb-1">{speaker.role}</p>
 

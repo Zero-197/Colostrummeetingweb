@@ -128,6 +128,46 @@ const speakers = [
             "Recipient of multiple awards and fellowships in immunology and virology",
             "Research advancing maternal vaccination to increase breast milk antibodies and neonatal immune protection"
         ]
+    },
+    {
+        id: 8,
+        name: "Dr. Josef Gross",
+        title: "Professor",
+        affiliation: "Department of Veterinary Physiology, University of Bern, Switzerland",
+        image: "/Josef.jpg", // reemplazar al subir archivo
+        expertise: [
+            "Transition dairy cow physiology",
+            "Neonatal calf metabolism",
+            "Colostrum composition variability",
+            "Endocrine regulation of energy metabolism",
+            "Mammary immune responsiveness"
+        ],
+        bio: "Dr. Josef Gross is Professor and head of the Veterinary Physiology group at the University of Bern, Switzerland. He received his PhD from the Technical University of Munich, Germany, in 2011. His research primarily focuses on the impact of nutrition on the adaptive physiology of transition dairy cows and neonatal calves. His work addresses animal-related factors influencing variation in colostrum composition in farm animals, as well as the role of individual nutrients and metabolites in the endocrine regulation of energy metabolism, periparturient blood–milk barrier formation, and mammary immune responsiveness.",
+        highlights: [
+            "Head of the Veterinary Physiology group at the University of Bern",
+            "Expert in nutrition-driven adaptive physiology of dairy cows and calves",
+            "Research linking metabolism, colostrum quality, and mammary immunity"
+        ]
+    },
+    {
+        id: 9,
+        name: "Dr. Caitlin Vonderohe",
+        title: "Assistant Professor",
+        affiliation: "Department of Pediatrics, Baylor College of Medicine",
+        image: "/Caitlin.jpg", // reemplazar al subir archivo
+        expertise: [
+            "Pediatric and neonatal nutrition",
+            "Preterm infant inflammatory conditions",
+            "Preclinical animal models",
+            "Translational cell culture models",
+            "Nutritional and pharmaceutical interventions"
+        ],
+        bio: "Dr. Caitlin Vonderohe is an Assistant Professor in the Department of Pediatrics at Baylor College of Medicine. She completed her PhD and DVM at Purdue University, followed by postdoctoral research in pediatric nutrition at Baylor College of Medicine. Her research program focuses on developmental and inflammatory conditions affecting preterm infants, using preterm neonatal piglet models alongside translational cell culture approaches. She integrates her training as a veterinarian and animal scientist to develop preclinical models for studying nutritional, surgical, and pharmaceutical interventions in pediatric health.",
+        highlights: [
+            "Dual training as veterinarian and animal scientist",
+            "Leader in translational models for preterm infant research",
+            "Research advancing nutritional and therapeutic strategies in pediatrics"
+        ]
     }
 ]
 

@@ -10,9 +10,9 @@ const program = [
                 location: "The University Club, University of Guelph",
                 maps: "https://maps.google.com/?q=The+University+Club,+University+of+Guelph",
                 sessions: [
+                    { time: "17:00–19:00", activity: "Dinner and Social" },
                     { time: "18:00", activity: "Opening Remarks" },
                     { time: "18:05", activity: "Keynote – Dr. Bruce German, UC Davis" },
-                    { time: "17:00–19:00", activity: "Dinner and Social" },
                 ],
             },
         ],
@@ -26,15 +26,36 @@ const program = [
                 sessions: [
                     { time: "08:00", activity: "Coffee Break" },
                     { time: "08:25", activity: "Opening Remarks" },
-                    { time: "08:30", activity: "Keynote – Dr. Nilusha Malmuthuge, University of Calgary" },
-                    { time: "09:00", activity: "Keynote – Dr. Sabine Mann, Cornell University" },
-                    { time: "09:30", activity: "15-min Oral Presentations" },
+
+                    // Thursday AM Keynotes (rearranged + titles)
+                    {
+                        time: "08:30",
+                        activity:
+                            'Keynote Presentation – Dr. Russ Hovey, UC Davis — “Cellular dynamics in the mammary gland during the transition to lactation”',
+                    },
+                    {
+                        time: "09:15",
+                        activity:
+                            'Keynote Presentation – Dr. Chantal Farmer, AAFC — “Feeding to maximize mammary development in pregnant swine”',
+                    },
+
                     { time: "10:00", activity: "Coffee Break" },
                     { time: "10:30", activity: "15-min Oral Presentations" },
                     { time: "11:30", activity: "Discussion Panel" },
                     { time: "12:00", activity: "Lunch" },
-                    { time: "13:30", activity: "Keynote Presentation" },
-                    { time: "14:00", activity: "Keynote Presentation" },
+
+                    // Thursday PM Keynotes (rearranged + titles)
+                    {
+                        time: "13:00",
+                        activity:
+                            'Keynote Presentation – Dr. Marta Gonzalez-Cabrera, ULPGC — “Hacking colostrogenesis through the lens of small ruminants”',
+                    },
+                    {
+                        time: "13:45",
+                        activity:
+                            'Keynote Presentation – Dr. Stephanie Langel, Case Western Reserve University School of Medicine — “From Mucosa to Milk: Trafficking Pathways That Shape Colostral Antibody Immunity”',
+                    },
+
                     { time: "14:30", activity: "Coffee Break" },
                     { time: "15:00", activity: "Student Oral Competition" },
                     { time: "16:15", activity: "Discussion Panel" },
@@ -42,8 +63,8 @@ const program = [
                 ],
             },
             {
-                location: "Osborne Farms",
-                maps: "https://maps.google.com/?q=Osborne+Farms",
+                location: "Elora Mill, Elora, ON",
+                maps: "https://maps.google.com/?q=Elora+Mill,+Elora,+ON",
                 sessions: [{ time: "17:00–20:00", activity: "Dinner and Social" }],
             },
         ],
@@ -56,15 +77,36 @@ const program = [
                 maps: "https://maps.google.com/?q=The+Arboretum,+University+of+Guelph",
                 sessions: [
                     { time: "08:00", activity: "Coffee Break" },
-                    { time: "08:30", activity: "Keynote – Dr. Russ Hovey, UC Davis" },
-                    { time: "09:00", activity: "Keynote – Dr. Chantal Farmer, AAFC" },
-                    { time: "09:30", activity: "15-min Oral Presentations" },
+
+                    // Friday AM Keynotes (rearranged + titles)
+                    {
+                        time: "08:30",
+                        activity:
+                            'Keynote Presentation – Dr. Caitlin Vonderohe, Baylor College of Medicine — “Piglets on a Mission: Neonatal Swine as Powerful Models for Human Nutrition, Health, and Development”',
+                    },
+                    {
+                        time: "09:15",
+                        activity:
+                            'Keynote Presentation – Dr. Josef Gross, University of Bern — “Beyond IgG: The impact of colostrum components on neonatal calf physiology and development”',
+                    },
+
                     { time: "10:00", activity: "Coffee Break" },
                     { time: "10:30", activity: "15-min Oral Presentations" },
                     { time: "11:30", activity: "Discussion Panel" },
                     { time: "12:00", activity: "Lunch" },
-                    { time: "13:30", activity: "Keynote Presentation" },
-                    { time: "14:00", activity: "Keynote Presentation" },
+
+                    // Friday PM Keynotes (rearranged + titles)
+                    {
+                        time: "13:00",
+                        activity:
+                            'Keynote Presentation – Dr. Nilusha Malmuthuge, University of Calgary — “Colostrum Management To Nuture the Neonatal Calf Gut Microbiome: Moving Beyond Passive Immunity”',
+                    },
+                    {
+                        time: "13:45",
+                        activity:
+                            'Keynote Presentation – Dr. Sabine Mann, Cornell University — “Navigating colostrum production, harvest, and feeding management to achieve excellent transfer of passive immunity”',
+                    },
+
                     { time: "14:30", activity: "Coffee Break" },
                     { time: "15:00", activity: "15-min Oral Presentations" },
                     { time: "16:00", activity: "Discussion Panel" },
@@ -74,6 +116,20 @@ const program = [
         ],
     },
 ]
+
+// Producer Day location correction (if present elsewhere in your data, this will fix it)
+const PRODUCER_DAY_OLD = "Peter Clark Hall"
+const PRODUCER_DAY_NEW = "Rozanski Hall, University of Guelph"
+const PRODUCER_DAY_NEW_MAPS = "https://maps.google.com/?q=Rozanski+Hall,+University+of+Guelph"
+
+const programWithProducerDayFix = program.map((d) => ({
+    ...d,
+    venues: d.venues.map((v) =>
+        v.location.includes(PRODUCER_DAY_OLD)
+            ? { ...v, location: PRODUCER_DAY_NEW, maps: PRODUCER_DAY_NEW_MAPS }
+            : v
+    ),
+}))
 
 export default function ProgramPage() {
     return (
@@ -85,21 +141,15 @@ export default function ProgramPage() {
                         <Calendar className="w-8 h-8 text-orange-600" />
                         Conference Program
                     </h1>
-
                 </header>
 
                 {/* Days */}
                 <div className="space-y-12">
-                    {program.map((day, idx) => (
-                        <Card
-                            key={idx}
-                            className="shadow-lg hover:shadow-xl transition-shadow border border-orange-200"
-                        >
+                    {programWithProducerDayFix.map((day, idx) => (
+                        <Card key={idx} className="shadow-lg hover:shadow-xl transition-shadow border border-orange-200">
                             <CardContent className="p-6 sm:p-8">
                                 {/* Day header */}
-                                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
-                                    {day.day}
-                                </h2>
+                                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">{day.day}</h2>
 
                                 <div className="space-y-10">
                                     {day.venues.map((venue, vidx) => (

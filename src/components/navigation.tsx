@@ -13,7 +13,7 @@ const navigation = [
   { name: "Welcome", href: "/" },
   { name: "Info", href: "/info" },
   { name: "Venue", href: "/venue" },
-  { name: "Organizing Committee", href: "/organizingcommittee" },
+  { name: "Organizing Committee", href: "/organizing-committee" },
   { name: "Program", href: "/program" },
   { name: "Registration", href: "/registration" },
   { name: "Speakers", href: "/speakers" },
@@ -21,6 +21,7 @@ const navigation = [
   { name: "Producer Day", href: "/producerday" },
   { name: "Sponsors", href: "/sponsors" },
   { name: "Attractions", href: "/attractions" },
+  { name: "Abstract Submission", href: "/abstract-submission" },
 ]
 
 export function Navigation() {

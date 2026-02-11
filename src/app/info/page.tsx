@@ -53,7 +53,7 @@ export default function InfoPage() {
                             </p>
                         </section>
 
-                        {/* Abstract Submission */}
+                        {/* abstract-submission */}
                         <section className="space-y-3">
                             <h2 className="text-xl font-semibold text-blue-700 flex items-center gap-2">
                                 <FileText className="w-5 h-5" /> Abstract Submission
