@@ -4,24 +4,26 @@ import { Card, CardContent } from "@/components/ui/card"
 const goldSponsors = [
     { id: 1, name: "Grober Nutrition", logo: "/logos/gober.jpg", url: "https://www.grobernutrition.com/" },
     { id: 2, name: "SCCL", logo: "/logos/sccl.png", url: "https://sccl.com/" },
+    { id: 3, name: "Merck&MSD", logo: "/logos/merck&msd.png", url: "https://www.merck.com/" },
+
 ]
 
 const silverSponsors = [
     { id: 1, name: "Veal Farmers of Ontario", logo: "/logos/veal.png", url: "https://vealfarmers.ca/" },
-    // ✅ Updated Mapleview logo path: replace filename after you upload the new logo
     { id: 2, name: "Mapleview Agri", logo: "/logos/maple2.png", url: "https://mapleviewagri.ca/" },
     { id: 3, name: "Phytobiotics", logo: "/logos/phytobiotics.png", url: "https://www.phytobiotics.com/en_nam/" },
-    // ✅ New Silver Sponsor
     { id: 4, name: "First Defense Calf Health", logo: "/logos/first-defense.png", url: "https://firstdefensecalfhealth.com/" },
-    { id: 5, name: "Merck&MSD", logo: "/logos/merck&msd.png", url: "https://www.merck.com/" },
+    { id: 5, name: "Dairy Tech", logo: "/logos/dairytech.png", url: "https://dairytechinc.com/" },
+    { id: 6, name: "Holm Laue", logo: "/logos/holmlaue.png", url: "https://www.holm-laue.com/?lang=en" },
 ]
 
 const bronzeSponsors = [
     { id: 1, name: "Coloquick", logo: "/logos/coloquick.png", url: "https://coloquick.com/" },
-    // ✅ New Bronze Sponsors
     { id: 2, name: "Lallemand", logo: "/logos/lallemand.png", url: "https://www.lallemand.com/en/" },
     { id: 3, name: "Förster-Technik", logo: "/logos/foerster-technik.png", url: "https://www.foerster-technik.com/" },
     { id: 4, name: "Semex&EastGen", logo: "/logos/Semex&EastGen.png", url: "https://www.semex.com/" },
+    { id: 5, name: "Trouw Nutrition", logo: "/logos/trouw.png", url: "https://www.trouwnutrition.ca/" },
+    { id: 6, name: "TechMix", logo: "/logos/techmix.png", url: "https://www.techmixglobal.com/" },
 ]
 
 function SponsorGrid({ sponsors }: { sponsors: { id: number; name: string; logo: string; url?: string }[] }) {

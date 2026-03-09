@@ -12,7 +12,7 @@ const program = [
                 sessions: [
                     { time: "17:00–19:00", activity: "Dinner and Social" },
                     { time: "18:00", activity: "Opening Remarks" },
-                    { time: "18:05", activity: "Keynote – Dr. Bruce German, UC Davis" },
+                    { time: "18:05", activity: 'Keynote – Dr. Bruce German, UC Davis — “Colostrum: guiding a fragile gut into the real world”' },
                 ],
             },
         ],

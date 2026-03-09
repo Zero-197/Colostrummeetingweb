@@ -17,7 +17,7 @@ const navigation = [
   { name: "Program", href: "/program" },
   { name: "Registration", href: "/registration" },
   { name: "Speakers", href: "/speakers" },
-  { name: "Accommodation", href: "/accommodation" },
+  { name: "Accommodation and Travel", href: "/accommodation&travel" },
   { name: "Producer Day", href: "/producerday" },
   { name: "Sponsors", href: "/sponsors" },
   { name: "Attractions", href: "/attractions" },

@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { Card, CardContent } from "@/components/ui/card"
+import {Card, CardContent, CardTitle} from "@/components/ui/card"
 
 export default function AccommodationPage() {
     return (
@@ -17,7 +17,91 @@ export default function AccommodationPage() {
                     </CardContent>
                 </Card>
 
-                {/* DELTA HOTEL */}
+                <section className="bg-white shadow-lg rounded-xl p-8 space-y-8">
+
+                    <div>
+                        <h2 className="text-2xl font-semibold text-gray-800 mb-3">
+                            Airport Shuttle Transportation
+                        </h2>
+
+                        <p className="text-gray-600">
+                            We have arranged a special conference rate with{" "}
+                            <span className="font-medium">Red Car Airport Shuttle Service</span>.
+                            When booking, use the code:
+                        </p>
+
+                        <div className="mt-3 inline-block bg-gray-100 px-4 py-2 rounded-lg font-mono text-lg text-red-600">
+                            ISMC26
+                        </div>
+                    </div>
+
+                    <Card className="bg-gray-50 border rounded-xl">
+                        <CardTitle className="px-10 pt-8 text-lg font-semibold text-gray-800">
+                            Shuttle Discounts
+                        </CardTitle>
+
+                        <CardContent className="p-10 pt-4">
+                            <p className="text-gray-600 mb-4">
+                                Your online booking will include the following discounts
+                                (per direction) from Red Car's current published rates:
+                            </p>
+
+                            <ul className="space-y-2 text-gray-700 list-disc pl-6">
+                                <li>
+                                    <span className="font-medium">$15.00</span> – Hamilton International Airport (Shared Ride only)
+                                </li>
+                                <li>
+                                    <span className="font-medium">$20.00</span> – Toronto International Airport (Shared Ride or Private)
+                                </li>
+                                <li>
+                                    <span className="font-medium">$15.00</span> – Toronto Island Airport (Private only)
+                                </li>
+                                <li>
+                                    <span className="font-medium">$15.00</span> – Waterloo International Airport (Shared Ride only)
+                                </li>
+                            </ul>
+                        </CardContent>
+                    </Card>
+
+                    <div className="space-y-4 text-gray-600">
+                        <p>
+                            Your online booking will be billed immediately and you will receive an email
+                            confirmation including your check-in location at the airport. You are not
+                            officially booked until you receive a confirmation form with confirmation numbers.
+                        </p>
+
+                        <p>
+                            For your accommodation, we have secured discounted rates at hotels near the
+                            <span className="font-medium"> University of Guelph’s Arboretum</span>.
+                            Please use the booking links below.
+                        </p>
+
+                        <p>
+                            Transportation between the <span className="font-medium">Delta</span>,
+                            <span className="font-medium"> Staybridge Suites</span>, and the Arboretum
+                            will be provided daily. Guests staying in
+                            <span className="font-medium"> On-Campus Accommodations</span> can walk to the
+                            Arboretum.
+                        </p>
+
+                        <p>
+                            Transportation to the off-site special event on
+                            <span className="font-medium"> Thursday, May 21</span> and return transport to
+                            On-Campus Accommodations, the Delta, and Staybridge Suites will also be provided.
+                        </p>
+
+                        <p>
+                            If you need assistance booking Red Car shuttles or hotels, please contact:
+                            <a
+                                href="mailto:ismc@uoguelph.ca"
+                                className="text-blue-600 hover:underline ml-1"
+                            >
+                                ismc@uoguelph.ca
+                            </a>
+                        </p>
+                    </div>
+
+                </section>
                 <section>
                     <h2 className="text-3xl font-bold text-blue-700 mb-8">Delta Hotel by Marriott</h2>
 
