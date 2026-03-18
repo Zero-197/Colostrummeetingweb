@@ -24,6 +24,8 @@ const bronzeSponsors = [
     { id: 4, name: "Semex&EastGen", logo: "/logos/Semex&EastGen.png", url: "https://www.semex.com/" },
     { id: 5, name: "Trouw Nutrition", logo: "/logos/trouw.png", url: "https://www.trouwnutrition.ca/" },
     { id: 6, name: "TechMix", logo: "/logos/techmix.png", url: "https://www.techmixglobal.com/" },
+    { id: 7, name: "Urban GmbH", logo: "/logos/LogoUrban.png", url: "https://www.urbanonline.de/" },
+    { id: 8, name: "Calf Star", logo: "/logos/CalfStar.png", url: "https://calfstar.com/" },
 ]
 
 function SponsorGrid({ sponsors }: { sponsors: { id: number; name: string; logo: string; url?: string }[] }) {
