@@ -52,23 +52,59 @@ export default function ProducerDayPage() {
         <div className="min-h-screen bg-gradient-to-br from-orange-50 to-yellow-100">
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
                 <div className="bg-white shadow-md rounded-xl p-8">
-                    <h1 className="text-4xl font-bold text-gray-900 mb-4">Producer Day 2026</h1>
+                    <h1 className="text-4xl font-bold text-gray-900 mb-4">
+                        Producer Day 2026
+                    </h1>
 
+                    {/* DATE */}
                     <div className="flex items-center gap-3 text-gray-700 mb-4">
                         <Calendar className="w-5 h-5" />
-                        <p className="font-medium">Saturday, May 23rd, 2026 — 10:00 AM to 2:30 PM</p>
+                        <p className="font-medium">
+                            Saturday, May 23rd, 2026 — 10:00 AM to 2:30 PM
+                        </p>
                     </div>
 
-                    {/* UPDATED LOCATION */}
+                    {/* LOCATION */}
                     <div className="flex items-center gap-3 text-gray-700 mb-4">
                         <MapPin className="w-5 h-5" />
-                        <p className="font-medium">Rozanski Hall, University of Guelph</p>
+                        <p className="font-medium">
+                            Rozanski Hall, University of Guelph
+                        </p>
                     </div>
 
-                    <p className="text-gray-600 leading-relaxed mb-4">
-                        Followed by an optional tour of the state-of-the-art Ontario Dairy Research Center in Elora, ON.
-                    </p>
+                    {/* DESCRIPTION */}
+                    <div className="text-gray-600 leading-relaxed mb-6 space-y-3">
+                        <p>
+            <span className="font-semibold text-gray-800">
+                About Producer Day:
+            </span>{" "}
+                            Ask your calf management, health, and nutrition questions when you
+                            register, and our keynote speakers will shape the morning program
+                            around them.
+                        </p>
 
+                        <p>
+                            After lunch, the focus turns to on-farm application with a producer
+                            panel, followed by an optional tour of the Ontario Dairy Research
+                            Centre and Ontario Beef Research Centre.
+                        </p>
+
+                        <div>
+                            <p className="font-semibold text-gray-800 mb-1">Schedule:</p>
+                            <ul className="list-disc list-inside space-y-1">
+                                <li>10:00 AM to 12:00 PM – Keynote presentations</li>
+                                <li>12:00 PM to 1:00 PM – Lunch</li>
+                                <li>1:00 PM to 2:30 PM – Producer panel</li>
+                            </ul>
+                        </div>
+
+                        <p>
+                            Followed by an optional tour of the state-of-the-art Ontario Dairy
+                            Research Center in Elora, ON.
+                        </p>
+                    </div>
+
+                    {/* BUTTON */}
                     <a
                         href="https://uguelph.sabreconnect.com/registration/Register/default.aspx?code=ISMC2026"
                         className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition"
