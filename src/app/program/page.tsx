@@ -7,12 +7,12 @@ const program = [
         day: "Wednesday, May 20",
         venues: [
             {
-                location: "The University Club, University of Guelph",
-                maps: "https://maps.google.com/?q=The+University+Club,+University+of+Guelph",
+                location: "The Summerlee Science Complex, University of Guelph",
+                maps: "https://maps.google.com/?q=Summerlee+Science+Complex,+University+of+Guelph",
                 sessions: [
-                    { time: "17:00–19:00", activity: "Dinner and Social" },
+                    { time: "17:00–20:00", activity: "Dinner and Social" },
                     { time: "18:00", activity: "Opening Remarks" },
-                    { time: "18:05", activity: 'Keynote – Dr. Bruce German, UC Davis — “Colostrum: guiding a fragile gut into the real world”' },
+                    { time: "18:05", activity: 'Keynote – Dr. Bruce German, UC Davis — "Colostrum: guiding a fragile gut into the real world"' },
                 ],
             },
         ],
@@ -26,38 +26,77 @@ const program = [
                 sessions: [
                     { time: "08:00", activity: "Coffee Break" },
                     { time: "08:25", activity: "Opening Remarks" },
-
-                    // Thursday AM Keynotes (rearranged + titles)
                     {
                         time: "08:30",
                         activity:
-                            'Keynote Presentation – Dr. Russ Hovey, UC Davis — “Cellular dynamics in the mammary gland during the transition to lactation”',
+                            'Keynote Presentation – Dr. Chantal Farmer, AAFC — "Feeding to maximize mammary development in pregnant swine"',
                     },
                     {
                         time: "09:15",
                         activity:
-                            'Keynote Presentation – Dr. Chantal Farmer, AAFC — “Feeding to maximize mammary development in pregnant swine”',
+                            'Keynote Presentation – Dr. Russ Hovey, UC Davis — "Cellular dynamics in the mammary gland during the transition to lactation"',
                     },
-
                     { time: "10:00", activity: "Coffee Break" },
                     { time: "10:30", activity: "15-min Oral Presentations" },
+                    {
+                        time: "10:30",
+                        activity:
+                            'Anja Strathe, University of Copenhagen — "Effect of increasing dose of histidine during transition and lactation of sows on sow blood parameters and colostrum and milk composition"',
+                    },
+                    {
+                        time: "10:45",
+                        activity:
+                            'Eduardo Ribiero, University of Guelph — "Late-gestation factors associated with IgG yield in colostrum"',
+                    },
+                    {
+                        time: "11:00",
+                        activity:
+                            'Sierra Stillabower, Ohio State University — "Effect of gestation stage and mammary tissue regional on mammary epithelial and endothelial cell proliferation in primigravid dairy heifers"',
+                    },
+                    {
+                        time: "11:15",
+                        activity:
+                            'Craig Baumrucker, Pennsylvania State University — "Relationship Between IgG1 and Lactoferrin in Bovine Colostrum"',
+                    },
                     { time: "11:30", activity: "Discussion Panel" },
                     { time: "12:00", activity: "Lunch" },
-
-                    // Thursday PM Keynotes (rearranged + titles)
                     {
                         time: "13:00",
                         activity:
-                            'Keynote Presentation – Dr. Marta Gonzalez-Cabrera, ULPGC — “Hacking colostrogenesis through the lens of small ruminants”',
+                            'Keynote Presentation – Dr. Marta Gonzalez-Cabrera, ULPGC — "Hacking colostrogenesis through the lens of small ruminants"',
                     },
                     {
                         time: "13:45",
                         activity:
-                            'Keynote Presentation – Dr. Stephanie Langel, Case Western Reserve University School of Medicine — “From Mucosa to Milk: Trafficking Pathways That Shape Colostral Antibody Immunity”',
+                            'Keynote Presentation – Dr. Stephanie Langel, Case Western Reserve University School of Medicine — "From Mucosa to Milk: Trafficking Pathways That Shape Colostral Antibody Immunity"',
                     },
-
                     { time: "14:30", activity: "Coffee Break" },
                     { time: "15:00", activity: "Student Oral Competition" },
+                    {
+                        time: "15:00",
+                        activity:
+                            'Nicole Moran, University of Guelph — "Impact of Selenium Supplementation in Late Gestation on Ovine Colostrum Selenium, Fatty Acid and Immunoglobulin Content"',
+                    },
+                    {
+                        time: "15:15",
+                        activity:
+                            'Philipp Egli, University of Bern — "Influence of different sow and farrowing parameters on colostrum quality in a free farrowing system"',
+                    },
+                    {
+                        time: "15:30",
+                        activity:
+                            'Lucia Ayala, University of Murcia — "In Vitro Effects of Goat and Sow Colostrum on IPEC-J2 Cell Proliferation and Escherichia coli Growth"',
+                    },
+                    {
+                        time: "15:45",
+                        activity:
+                            'Paiton McDonald, Michigan State University — "Characterizing glycosylation profile of secretory immunoglobulin A from bovine saliva and colostrum and impacts on neutrophil function"',
+                    },
+                    {
+                        time: "16:00",
+                        activity:
+                            'Talia Groening, University of Guelph — "Late Gestation Lysine (Protein) Supply Marginally Alters Mammary Development in Gilts"',
+                    },
                     { time: "16:15", activity: "Discussion Panel" },
                     { time: "16:45", activity: "Closing Remarks" },
                 ],
@@ -77,38 +116,72 @@ const program = [
                 maps: "https://maps.google.com/?q=The+Arboretum,+University+of+Guelph",
                 sessions: [
                     { time: "08:00", activity: "Coffee Break" },
-
-                    // Friday AM Keynotes (rearranged + titles)
                     {
                         time: "08:30",
                         activity:
-                            'Keynote Presentation – Dr. Caitlin Vonderohe, Baylor College of Medicine — “Piglets on a Mission: Neonatal Swine as Powerful Models for Human Nutrition, Health, and Development”',
+                            'Keynote Presentation – Dr. Caitlin Vonderohe, Baylor College of Medicine — "Piglets on a Mission: Neonatal Swine as Powerful Models for Human Nutrition, Health, and Development"',
                     },
                     {
                         time: "09:15",
                         activity:
-                            'Keynote Presentation – Dr. Josef Gross, University of Bern — “Beyond IgG: The impact of colostrum components on neonatal calf physiology and development”',
+                            'Keynote Presentation – Dr. Josef Gross, University of Bern — "Beyond IgG: The impact of colostrum components on neonatal calf physiology and development"',
                     },
-
                     { time: "10:00", activity: "Coffee Break" },
                     { time: "10:30", activity: "15-min Oral Presentations" },
+                    {
+                        time: "10:30",
+                        activity:
+                            'Helene Quesnel, INRAE — "Evolution of milk oligosaccharide profiles in porcine colostrum and mature milk"',
+                    },
+                    {
+                        time: "10:45",
+                        activity:
+                            'Alexander Grahofer, University of Bern — "Colostrum progesterone, albumin, and α-lactalbumin concentrations in relation to farrowing dynamics and reproductive performance of sows"',
+                    },
+                    {
+                        time: "11:00",
+                        activity:
+                            'Lisa Gamsjager, North Carolina State University — "Comparison of early fecal microbiota establishment and IgG absorption in dairy calves receiving colostrum replacer or maternal colostrum"',
+                    },
+                    {
+                        time: "11:15",
+                        activity:
+                            'Terese Jarltoft, Aarhus University — "Ultrafiltration reduces osmolality of bovine colostrum and may enhance IgG absorption in newborn calves"',
+                    },
                     { time: "11:30", activity: "Discussion Panel" },
                     { time: "12:00", activity: "Lunch" },
-
-                    // Friday PM Keynotes (rearranged + titles)
                     {
                         time: "13:00",
                         activity:
-                            'Keynote Presentation – Dr. Nilusha Malmuthuge, University of Calgary — “Colostrum Management To Nuture the Neonatal Calf Gut Microbiome: Moving Beyond Passive Immunity”',
+                            'Keynote Presentation – Dr. Nilusha Malmuthuge, University of Calgary — "Colostrum Management To Nurture the Neonatal Calf Gut Microbiome: Moving Beyond Passive Immunity"',
                     },
                     {
                         time: "13:45",
                         activity:
-                            'Keynote Presentation – Dr. Sabine Mann, Cornell University — “Navigating colostrum production, harvest, and feeding management to achieve excellent transfer of passive immunity”',
+                            'Keynote Presentation – Dr. Sabine Mann, Cornell University — "Navigating colostrum production, harvest, and feeding management to achieve excellent transfer of passive immunity"',
                     },
-
                     { time: "14:30", activity: "Coffee Break" },
                     { time: "15:00", activity: "15-min Oral Presentations" },
+                    {
+                        time: "15:00",
+                        activity:
+                            'Donald Sockett, Wisconsin Veterinary Diagnostic Laboratory — "Transfer of passive immunity: Limitations of refractometry"',
+                    },
+                    {
+                        time: "15:15",
+                        activity:
+                            'Ben Enger, Ohio State University — "Utility and interpretation of colostrum Brix degree values in industry and research: Is everyone on the same page?"',
+                    },
+                    {
+                        time: "15:30",
+                        activity:
+                            'Ryan Davies, Veterinary Technical Consulting Ltd. — "Correlation of serum IgG and indirect measures of passive immunity in dairy and dairy-cross calves given a colostrum replacer: A diagnostic accuracy study"',
+                    },
+                    {
+                        time: "15:45",
+                        activity:
+                            'Dave Renaud, University of Guelph — "Beyond the first feeding: Colostrum use during diarrhea and weaning in dairy calves"',
+                    },
                     { time: "16:00", activity: "Discussion Panel" },
                     { time: "16:30", activity: "Closing Remarks" },
                 ],
@@ -116,20 +189,6 @@ const program = [
         ],
     },
 ]
-
-// Producer Day location correction (if present elsewhere in your data, this will fix it)
-const PRODUCER_DAY_OLD = "Peter Clark Hall"
-const PRODUCER_DAY_NEW = "Rozanski Hall, University of Guelph"
-const PRODUCER_DAY_NEW_MAPS = "https://maps.google.com/?q=Rozanski+Hall,+University+of+Guelph"
-
-const programWithProducerDayFix = program.map((d) => ({
-    ...d,
-    venues: d.venues.map((v) =>
-        v.location.includes(PRODUCER_DAY_OLD)
-            ? { ...v, location: PRODUCER_DAY_NEW, maps: PRODUCER_DAY_NEW_MAPS }
-            : v
-    ),
-}))
 
 export default function ProgramPage() {
     return (
@@ -145,7 +204,7 @@ export default function ProgramPage() {
 
                 {/* Days */}
                 <div className="space-y-12">
-                    {programWithProducerDayFix.map((day, idx) => (
+                    {program.map((day, idx) => (
                         <Card key={idx} className="shadow-lg hover:shadow-xl transition-shadow border border-orange-200">
                             <CardContent className="p-6 sm:p-8">
                                 {/* Day header */}

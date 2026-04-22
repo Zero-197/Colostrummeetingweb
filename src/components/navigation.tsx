@@ -22,6 +22,7 @@ const navigation = [
   { name: "Sponsors", href: "/sponsors" },
   { name: "Attractions", href: "/attractions" },
   { name: "Abstract Submission", href: "/abstract-submission" },
+  { name: "Special Events", href: "/special-events" },
 ]
 
 export function Navigation() {

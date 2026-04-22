@@ -5,6 +5,7 @@ const goldSponsors = [
     { id: 1, name: "Grober Nutrition", logo: "/logos/gober.jpg", url: "https://www.grobernutrition.com/" },
     { id: 2, name: "SCCL", logo: "/logos/sccl.png", url: "https://sccl.com/" },
     { id: 3, name: "Merck&MSD", logo: "/logos/merck&msd.png", url: "https://www.merck.com/" },
+    { id: 4, name: "Oxford Cattle Company", logo: "/logos/LogoOCC.jpg", url: "https://oxfordcattlecompany.com/" },
 
 ]
 
@@ -18,7 +19,7 @@ const silverSponsors = [
 ]
 
 const bronzeSponsors = [
-    { id: 1, name: "Coloquick", logo: "/logos/coloquick.png", url: "https://coloquick.com/" },
+    { id: 1, name: "Coloquick", logo: "/logos/Coloquick_logo_CMYK_2022.png", url: "https://coloquick.com/" },
     { id: 2, name: "Lallemand", logo: "/logos/lallemand.png", url: "https://www.lallemand.com/en/" },
     { id: 3, name: "Förster-Technik", logo: "/logos/foerster-technik.png", url: "https://www.foerster-technik.com/" },
     { id: 4, name: "Semex&EastGen", logo: "/logos/Semex&EastGen.png", url: "https://www.semex.com/" },
@@ -26,6 +27,10 @@ const bronzeSponsors = [
     { id: 6, name: "TechMix", logo: "/logos/techmix.png", url: "https://www.techmixglobal.com/" },
     { id: 7, name: "Urban GmbH", logo: "/logos/LogoUrban.png", url: "https://www.urbanonline.de/" },
     { id: 8, name: "Calf Star", logo: "/logos/CalfStar.png", url: "https://calfstar.com/" },
+    { id: 9, name: "Upper Grand Veterinary Clinic", logo: "/logos/UpperGrandVeterinaryClinic.png", url: "https://uppergrandvets.ca/" },
+    { id: 10, name: "Purina", logo: "/logos/PurinaVertiCMYK.png", url: "https://www.purina.ca/" },
+    { id: 11, name: "Floradale", logo: "/logos/Logo_November_2022PDATED__FINAL_CMYK.png", url: "https://www.floradalefeed.ca/" },
+    { id: 12, name: "Elanco", logo: "/logos/Elanco_Logo_Blue.jpg", url: "https://www.elanco.com/en-ca" },
 ]
 
 function SponsorGrid({ sponsors }: { sponsors: { id: number; name: string; logo: string; url?: string }[] }) {

@@ -1,6 +1,6 @@
 import Image from "next/image"
 import { Card, CardContent } from "@/components/ui/card"
-import { MapPin, Award, Calendar } from "lucide-react"
+import { MapPin, Award, Calendar, ParkingCircle } from "lucide-react"
 
 const producerSpeakers = [
     {
@@ -8,7 +8,7 @@ const producerSpeakers = [
         name: "Dr. Dave Renaud",
         role: "Keynote Speaker",
         affiliation: "Department of Population Medicine, University of Guelph",
-        image: "/dave.jpg", // replace with real path
+        image: "/dave.jpg",
         bio: "Dr. Dave Renaud is an Associate Professor at the University of Guelph. He received his DVM from the Ontario Veterinary College and a PhD in epidemiology from the Department of Population Medicine at the University of Guelph. His research focuses on identifying factors associated with improving cattle health, specifically in calves, and evaluating alternative management strategies to reduce antimicrobial use. He is also a practicing veterinarian working with dairy producers and calf raisers around the Guelph area.",
         highlights: [
             "Associate Professor at University of Guelph",
@@ -22,7 +22,7 @@ const producerSpeakers = [
         name: "Dr. Sabine Mann",
         role: "Keynote Speaker",
         affiliation: "Department of Population Medicine and Diagnostic Sciences, Cornell University",
-        image: "/sabine.png", // replace with real path
+        image: "/sabine.png",
         bio: "Dr. Sabine Mann is an Associate Professor of Ambulatory and Production Medicine at Cornell University. She received her DVM degree from Hannover, Germany, her veterinary doctorate from LMU Munich, Germany, and her PhD from Cornell University in transition cow nutrition, physiology, and epidemiology. Her research focuses on metabolism, nutrition, and immunology, with interest in nutritional strategies that improve resilience in newborn calves and postpartum cows.",
         highlights: [
             "Associate Professor at Cornell University",
@@ -36,7 +36,7 @@ const producerSpeakers = [
         name: "Dr. Michael Steele",
         role: "Keynote Speaker",
         affiliation: "Department of Animal Biosciences, University of Guelph",
-        image: "/michael.jpg", // replace with real path
+        image: "/michael.jpg",
         bio: "Dr. Michael Steele is a Professor at the University of Guelph, where his research focuses on how colostrum, milk programs, and early feeding strategies influence calf health, metabolism, and long-term performance. He collaborates with producers and industry partners to transform science into practical on-farm solutions. He has authored over 100 high-impact publications and is widely recognized for advancing calf welfare and dairy sustainability.",
         highlights: [
             "Professor at University of Guelph",
@@ -75,9 +75,9 @@ export default function ProducerDayPage() {
                     {/* DESCRIPTION */}
                     <div className="text-gray-600 leading-relaxed mb-6 space-y-3">
                         <p>
-            <span className="font-semibold text-gray-800">
-                About Producer Day:
-            </span>{" "}
+                            <span className="font-semibold text-gray-800">
+                                About Producer Day:
+                            </span>{" "}
                             Ask your calf management, health, and nutrition questions when you
                             register, and our keynote speakers will shape the morning program
                             around them.
@@ -111,6 +111,27 @@ export default function ProducerDayPage() {
                     >
                         Register — $35 per person
                     </a>
+                </div>
+
+                {/* LOCATION AND PARKING */}
+                <div className="bg-white shadow-md rounded-xl p-8">
+                    <h2 className="text-2xl font-bold text-gray-900 mb-3 flex items-center gap-2">
+                        <ParkingCircle className="w-6 h-6 text-blue-600" />
+                        Location and Parking
+                    </h2>
+                    <p className="text-gray-600 leading-relaxed mb-6">
+                        Parking is free in every lot at the University on weekends. However, please see below for the
+                        most convenient parking options and how to walk to Rozanski Hall from each parking lot.
+                    </p>
+                    <div className="relative w-full rounded-lg overflow-hidden border border-gray-200">
+                        <Image
+                            src="/PD MAP.jpeg"
+                            alt="Parking map showing convenient lots and walking routes to Rozanski Hall"
+                            width={1200}
+                            height={900}
+                            className="w-full h-auto object-contain"
+                        />
+                    </div>
                 </div>
 
                 <div className="grid gap-10 md:gap-12">
