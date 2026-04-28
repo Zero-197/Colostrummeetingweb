@@ -63,41 +63,41 @@ const program = [
                     {
                         time: "13:00",
                         activity:
-                            'Keynote Presentation – Dr. Marta Gonzalez-Cabrera, ULPGC — "Hacking colostrogenesis through the lens of small ruminants"',
+                            'Keynote Presentation – Dr. Marta Gonzalez-Cabrera, University Las Palmas de Gran Canaria — "Hacking colostrogenesis through the lens of small ruminants"',
                     },
                     {
                         time: "13:45",
                         activity:
                             'Keynote Presentation – Dr. Stephanie Langel, Case Western Reserve University School of Medicine — "From Mucosa to Milk: Trafficking Pathways That Shape Colostral Antibody Immunity"',
                     },
-                    { time: "14:30", activity: "Coffee Break" },
-                    { time: "15:00", activity: "Student Oral Competition" },
+                    { time: "14:30", activity: "Discussion Panel" },
+                    { time: "15:00", activity: "Coffee Break" },
+                    { time: "15:30", activity: "Student Oral Competition" },
                     {
-                        time: "15:00",
+                        time: "15:30",
                         activity:
                             'Nicole Moran, University of Guelph — "Impact of Selenium Supplementation in Late Gestation on Ovine Colostrum Selenium, Fatty Acid and Immunoglobulin Content"',
                     },
                     {
-                        time: "15:15",
+                        time: "15:45",
                         activity:
                             'Philipp Egli, University of Bern — "Influence of different sow and farrowing parameters on colostrum quality in a free farrowing system"',
                     },
                     {
-                        time: "15:30",
+                        time: "16:00",
                         activity:
                             'Lucia Ayala, University of Murcia — "In Vitro Effects of Goat and Sow Colostrum on IPEC-J2 Cell Proliferation and Escherichia coli Growth"',
                     },
                     {
-                        time: "15:45",
+                        time: "16:15",
                         activity:
                             'Paiton McDonald, Michigan State University — "Characterizing glycosylation profile of secretory immunoglobulin A from bovine saliva and colostrum and impacts on neutrophil function"',
                     },
                     {
-                        time: "16:00",
+                        time: "16:30",
                         activity:
                             'Talia Groening, University of Guelph — "Late Gestation Lysine (Protein) Supply Marginally Alters Mammary Development in Gilts"',
                     },
-                    { time: "16:15", activity: "Discussion Panel" },
                     { time: "16:45", activity: "Closing Remarks" },
                 ],
             },

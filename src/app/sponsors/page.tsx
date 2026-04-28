@@ -31,6 +31,8 @@ const bronzeSponsors = [
     { id: 10, name: "Purina", logo: "/logos/PurinaVertiCMYK.png", url: "https://www.purina.ca/" },
     { id: 11, name: "Floradale", logo: "/logos/Logo_November_2022PDATED__FINAL_CMYK.png", url: "https://www.floradalefeed.ca/" },
     { id: 12, name: "Elanco", logo: "/logos/Elanco_Logo_Blue.jpg", url: "https://www.elanco.com/en-ca" },
+    { id: 13, name: "Grand valley", logo: "/logos/GVFLogo.png", url: "https://www.grandvalley.com/" },
+    { id: 14, name: "Farmers depot", logo: "/logos/FarmersDepot.png", url: "https://farmersdepot.ca/?gad_source=1&gad_campaignid=22709008064&gbraid=0AAAAAqTfxxKEqTpMxR1jPng0af-RiBw-_&gclid=EAIaIQobChMI5vLHjpyOlAMVfxStBh3FBRS_EAAYASAAEgIq9fD_BwE" },
 ]
 
 function SponsorGrid({ sponsors }: { sponsors: { id: number; name: string; logo: string; url?: string }[] }) {
