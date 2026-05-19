@@ -54,7 +54,7 @@ const program: ProgramDay[] = [
             time: "18:00",
             type: "remarks",
             title: "Opening Remarks",
-            speaker: "Dr. Michael Steele",
+            speaker: "Dr. Michael Steele and Dr. Amanda Fischer-Tlustos",
             institution: "University of Guelph",
           },
           {

@@ -81,12 +81,10 @@ export default function ProducerDayPage() {
                             Rozanski Hall, University of Guelph
                         </span>
                     </div>
-                    <a
-                        href="https://uguelph.sabreconnect.com/registration/Register/default.aspx?code=ISMC2026"
-                        className="inline-block bg-white text-orange-600 px-6 py-3 rounded-xl font-semibold hover:bg-orange-50 transition shadow-md text-sm sm:text-base"
-                    >
-                        Register — $35 per person
-                    </a>
+                    <p className="text-white text-sm sm:text-base max-w-md">
+                        Pre-registration for the Producer Day is now closed. However, if you are interested in attending as a walk-in, please email{" "}
+                        <a href="mailto:ismc@uoguelph.ca" className="underline font-semibold">ismc@uoguelph.ca</a>.
+                    </p>
                 </div>
             </div>
 
