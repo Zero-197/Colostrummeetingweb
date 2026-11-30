@@ -43,7 +43,7 @@ export default function AccommodationPage() {
                         <CardContent className="p-10 pt-4">
                             <p className="text-gray-600 mb-4">
                                 Your online booking will include the following discounts
-                                (per direction) from Red Car's current published rates:
+                                (per direction) from Red Car&apos;s current published rates:
                             </p>
 
                             <ul className="space-y-2 text-gray-700 list-disc pl-6">

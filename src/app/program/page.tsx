@@ -505,7 +505,7 @@ export default function ProgramPage() {
             <Calendar className="w-8 h-8 text-orange-600" />
             Conference Program
           </h1>
-          <p className="mt-2 text-gray-500 text-sm">May 20–22, 2025 · University of Guelph</p>
+          <p className="mt-2 text-gray-500 text-sm">May 20–22, 2026 · University of Guelph</p>
         </header>
 
         {/* Day tabs */}
